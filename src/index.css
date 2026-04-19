@@ -1,0 +1,42 @@
+@import 'tailwindcss';
+@config '../tailwind.config.js';
+
+@layer base {
+  html {
+    @apply font-sans antialiased;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply m-0 min-h-svh bg-cream text-charcoal;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    letter-spacing: -0.01em;
+  }
+
+  #root {
+    @apply min-h-svh w-full max-w-none text-left;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply text-balance;
+  }
+
+  p {
+    @apply text-pretty;
+  }
+}
+
+/* Chat surfaces: subtle teal + violet wash (WhatsApp / IG-inspired, light mode) */
+.chat-pattern {
+  background-color: rgba(248, 247, 243, 0.96);
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(0, 161, 140, 0.09), transparent 42%),
+    radial-gradient(circle at 88% 72%, rgba(139, 92, 246, 0.07), transparent 40%);
+}
